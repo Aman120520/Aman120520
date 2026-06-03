@@ -27,6 +27,6 @@
 <!-- This uses skillicons.dev to automatically generate the clean icon grid -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,firebase,git,github,vscode,figma" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,firebase,git,github,vscode,figma,notion,pr,redux,apollo,postman" />
   </a>
 </p>
