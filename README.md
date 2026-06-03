@@ -7,13 +7,13 @@
         <li>🚀 I'm a <b>High-Velocity Mobile Engineer</b> building zero-to-one cross-platform apps.</li>
         <li>🛠️ Currently architecting scalable whitelabel solutions and automated CI/CD pipelines (EAS, GitHub Actions).</li>
         <li>💬 Ask me about: <b>React Native, TypeScript, Expo, Firebase, and the MERN stack</b>.</li>
-        <li>📫 How to reach me: <b><a href="mailto:YOUR_EMAIL_HERE">amanvagadia12@gmail.com</a></b></li>
+        <li>📫 How to reach me: <b><a href="mailto:amanvagadia12@gmail.com">amanvagadia12@gmail.com</a></b></li>
         <li>📄 Check out my production portfolio: <b><a href="https://avportfolio.framer.website/">avportfolio.framer.website</a></b></li>
       </ul>
     </td>
     <td width="40%">
-      <!-- You can replace this link with any aesthetic GIF you prefer -->
-      <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" alt="Coding GIF" width="100%">
+      <!-- Cleaned Giphy URL to bypass GitHub Camo proxy issues -->
+      <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding GIF" width="100%">
     </td>
   </tr>
 </table>
