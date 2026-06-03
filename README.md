@@ -13,7 +13,7 @@
     </td>
     <td width="40%">
       <!-- You can replace this link with any aesthetic GIF you prefer -->
-      <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" alt="Coding GIF" width="100%">
+      <img src="[https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG1kdnVxcGQxcGhraWhxazQ4ZHo3ZjB0NWRnZGI3OWFobDRpNmFqZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tn33aiTi1jkl6H6/giphy.gif)" alt="Coding GIF" width="100%">
     </td>
   </tr>
 </table>
@@ -21,7 +21,6 @@
 ### Connect with me:
 <p align="left">
 <a href="https://linkedin.com/in/aman-vagadiya-5084b1217/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://avportfolio.framer.website/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="Portfolio" height="30" width="40" /></a>
 </p>
 
 ### Languages and Tools:
